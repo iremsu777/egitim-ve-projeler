@@ -1,0 +1,15 @@
+=== METIN ANALIZI VE ISLEM RAPORU ===
+
+Toplam Kelime Sayisi: 23
+En Sik Kullanilan Kelime: proje (4 kez)
+Cumle Sayisi: 3
+Ortalama Kelime Uzunlugu: 5.17
+
+=== ARAMA VE DEGISTIRME SONUCLARI ===
+
+Aranan Kelime: proje
+Bulunan Adet: 4
+Arama Suresi: 0.00006150 saniye
+Yeni Kelime: değiştirildi(proje)
+Degistirilen Kelime Sayisi: 4
+Degistirme Suresi: 0.00001010 saniye

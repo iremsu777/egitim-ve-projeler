@@ -1,0 +1,8 @@
+TURKCE ATBASH SIFRELEME RAPORU
+
+Okunan Dosya: C:\Users\irems\OneDrive\Masaüstü\python-programlama-dili\proje4\ornek_metin.txt
+Sifreli Cikti Dosyasi: sifreli_metin.txt
+Cozulmus Cikti Dosyasi: cozulmus_metin.txt
+
+Sifreleme Suresi: 5.340000097930897e-05 saniye
+Sifre Cozme Suresi: 4.3799998820759356e-05 saniye
